@@ -1,81 +1,67 @@
-﻿using Microsoft.Extensions.Configuration;
+﻿using Microsoft.Data.SqlClient;
 using System.Data;
-using Microsoft.Data.SqlClient;
 
-
-namespace FinalProject.Model
+public class Helper
 {
-    public class Helper
+    private string conString;
+
+    public Helper()
     {
-        private string conString;
+        var configuration = new ConfigurationBuilder()
+            .SetBasePath(Directory.GetCurrentDirectory())
+            .AddJsonFile("appsettings.json")
+            .Build();
+        conString = configuration.GetConnectionString("UsersDB");
+    }
 
-        public Helper()
+
+    public DataTable RetrieveTable(string SQLStr, string table)
+    {
+        SqlConnection con = new SqlConnection(conString);
+        SqlCommand cmd = new SqlCommand(SQLStr, con);
+        SqlDataAdapter ad = new SqlDataAdapter(cmd);
+        DataSet ds = new DataSet();
+        ad.Fill(ds, table);
+
+        return ds.Tables[table];
+    }
+
+
+    public DataTable RetrieveTable(SqlCommand cmd, string table)
+    {
+        using (SqlConnection con = new SqlConnection(conString))
         {
-            var configuration = new ConfigurationBuilder()
-                .SetBasePath(Directory.GetCurrentDirectory())
-                .AddJsonFile("appsettings.json")
-                .Build();
-            conString = configuration.GetConnectionString("UsersDB");
-        }
+            cmd.Connection = con;
 
-        public DataTable RetrieveTable(string SQLStr, string table)
-        // Gets A table from the data base according to the SELECT Command in SQLStr;
-        // Returns DataTable with the Table.
-        {
-            // connect to DataBase
-            SqlConnection con = new SqlConnection(conString);
-
-            // Build SQL Query
-            SqlCommand cmd = new SqlCommand(SQLStr, con);
-
-            // Build DataAdapter
             SqlDataAdapter ad = new SqlDataAdapter(cmd);
-
-            // Build DataSet to store the data
             DataSet ds = new DataSet();
-
-            // Get Data form DataBase into the DataSet
             ad.Fill(ds, table);
 
             return ds.Tables[table];
         }
+    }
+    // -------------------------------------------
 
 
+    public int Delete(int id, string table)
+    {
+        SqlConnection con = new SqlConnection(conString);
 
+        string SQLStr = $"SELECT * FROM {table} WHERE Id = {id}";
+        SqlCommand cmd = new SqlCommand(SQLStr, con);
 
-        public int Delete(int id, string table)
+        DataSet ds = new DataSet();
+        SqlDataAdapter adapter = new SqlDataAdapter(cmd);
+        adapter.Fill(ds, table);
+
+        if (ds.Tables[table].Rows.Count == 0)
         {
-            // The Method recieves an Id and deletes it from the user table.
-            // The method returns the number of rows affected (1) if it succeded.
-            // if the id of the user is not in the databse it will return -1
-
-            // התחברות למסד הנתונים
-            SqlConnection con = new SqlConnection(conString);
-
-            // בניית פקודת SQL
-            string SQLStr = $"SELECT * FROM {table} WHERE Id = {id}";
-            SqlCommand cmd = new SqlCommand(SQLStr, con);
-
-            // בניית DataSet
-            DataSet ds = new DataSet();
-
-            // טעינת סכימת הנתונים
-            SqlDataAdapter adapter = new SqlDataAdapter(cmd);
-            adapter.Fill(ds, table);
-
-            if (ds.Tables[table].Rows.Count == 0)
-            {
-                return -1;
-            }
-
-            // מחיקת השורה
-            ds.Tables[table].Rows[0].Delete();
-
-            // עדכון הדאטה סט בבסיס הנתונים
-            SqlCommandBuilder builder = new SqlCommandBuilder(adapter);
-            int n = adapter.Update(ds, table);
-            return n;
+            return -1;
         }
 
+        ds.Tables[table].Rows[0].Delete();
+        SqlCommandBuilder builder = new SqlCommandBuilder(adapter);
+        int n = adapter.Update(ds, table);
+        return n;
     }
 }

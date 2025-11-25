@@ -1,17 +1,22 @@
+wwwroot\css\Admin.css
 wwwroot\css\HomeP.css
 wwwroot\css\Login.css
 wwwroot\css\Register.css
 wwwroot\css\Singers.css
 wwwroot\css\site.css
 wwwroot\favicon.ico
-wwwroot\Images Cards\Beyonce.jpeg
-wwwroot\Images Cards\BrunoMars.jpeg
-wwwroot\Images Cards\Eyal.jpg
-wwwroot\Images Cards\LadyGaga.jpeg
-wwwroot\Images Cards\MichaelJackson.jpeg
-wwwroot\Images Cards\Noa.jpeg
-wwwroot\Images Cards\Odeya.jpg
-wwwroot\Images Cards\Omer.jpg
+wwwroot\images\anna.jpg
+wwwroot\images\Beyonce.jpg
+wwwroot\images\billie.jpg
+wwwroot\images\bruno.jpg
+wwwroot\images\eden.jpg
+wwwroot\images\Eyal.jpg
+wwwroot\images\ladyg.jpg
+wwwroot\images\michaelj.jpg
+wwwroot\images\Noa.jpeg
+wwwroot\images\Odeya.jpg
+wwwroot\images\Omer.jpg
+wwwroot\images\theweeknd.jpg
 wwwroot\js\Register.js
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap.css

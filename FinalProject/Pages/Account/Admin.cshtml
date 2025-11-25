@@ -1,0 +1,52 @@
+﻿@page
+@model FinalProject.Pages.Account.AdminModel
+
+<link href="~/css/admin.css" rel="stylesheet" />
+
+<div id="content">
+    <h2>Admin Panel</h2>
+
+    <form method="get" id="searchBox">
+        <input type="text" name="search" value="@Model.Search" placeholder="Search user..." class="form-control" />
+        <button class="btn btn-primary">Search</button>
+    </form>
+
+    <div id="table">
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>UserName</th>
+                    <th>First</th>
+                    <th>Last</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>City</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var u in Model.Users)
+                {
+                    <tr>
+                        <td>@u.Id</td>
+                        <td>@u.UserName</td>
+                        <td>@u.FirstName</td>
+                        <td>@u.LastName</td>
+                        <td>@u.Email</td>
+                        <td>@u.Phone</td>
+                        <td>@u.City</td>
+                        <td>
+                            <form method="post" asp-page-handler="Delete" asp-route-id="@u.Id">
+                                <button class="btn btn-danger btn-sm"
+                                        onclick="return confirm('Delete this user?');">
+                                    Delete
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

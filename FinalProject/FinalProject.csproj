@@ -14,14 +14,12 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="App_Data\Users.ldf" />
-    <Content Include="App_Data\Users.mdf" />
     <Content Include="Model\Helper.cs" />
     <Content Include="Model\User.cs" />
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="wwwroot\Images Cards\" />
+    <Folder Include="wwwroot\images\" />
     <Folder Include="App_Data\" />
   </ItemGroup>
 

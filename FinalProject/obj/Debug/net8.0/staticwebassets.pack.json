@@ -5,38 +5,6 @@
       "PackagePath": "staticwebassets\\FinalProject.5hr53ju77v.bundle.scp.css"
     },
     {
-      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Beyonce.jpeg",
-      "PackagePath": "staticwebassets\\Images Cards\\Beyonce.jpeg"
-    },
-    {
-      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\BrunoMars.jpeg",
-      "PackagePath": "staticwebassets\\Images Cards\\BrunoMars.jpeg"
-    },
-    {
-      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Eyal.jpg",
-      "PackagePath": "staticwebassets\\Images Cards\\Eyal.jpg"
-    },
-    {
-      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\LadyGaga.jpeg",
-      "PackagePath": "staticwebassets\\Images Cards\\LadyGaga.jpeg"
-    },
-    {
-      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\MichaelJackson.jpeg",
-      "PackagePath": "staticwebassets\\Images Cards\\MichaelJackson.jpeg"
-    },
-    {
-      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Noa.jpeg",
-      "PackagePath": "staticwebassets\\Images Cards\\Noa.jpeg"
-    },
-    {
-      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Odeya.jpg",
-      "PackagePath": "staticwebassets\\Images Cards\\Odeya.jpg"
-    },
-    {
-      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Omer.jpg",
-      "PackagePath": "staticwebassets\\Images Cards\\Omer.jpg"
-    },
-    {
       "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Logo\\Icon.jpg",
       "PackagePath": "staticwebassets\\Logo\\Icon.jpg"
     },
@@ -51,6 +19,10 @@
     {
       "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Logo\\node-v22.14.0-x64.msi",
       "PackagePath": "staticwebassets\\Logo\\node-v22.14.0-x64.msi"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Admin.css",
+      "PackagePath": "staticwebassets\\css\\Admin.css"
     },
     {
       "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\HomeP.css",
@@ -75,6 +47,54 @@
     {
       "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\favicon.ico",
       "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Beyonce.jpg",
+      "PackagePath": "staticwebassets\\images\\Beyonce.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Eyal.jpg",
+      "PackagePath": "staticwebassets\\images\\Eyal.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Noa.jpeg",
+      "PackagePath": "staticwebassets\\images\\Noa.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Odeya.jpg",
+      "PackagePath": "staticwebassets\\images\\Odeya.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Omer.jpg",
+      "PackagePath": "staticwebassets\\images\\Omer.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\anna.jpg",
+      "PackagePath": "staticwebassets\\images\\anna.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\billie.jpg",
+      "PackagePath": "staticwebassets\\images\\billie.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\bruno.jpg",
+      "PackagePath": "staticwebassets\\images\\bruno.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\eden.jpg",
+      "PackagePath": "staticwebassets\\images\\eden.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\ladyg.jpg",
+      "PackagePath": "staticwebassets\\images\\ladyg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\michaelj.jpg",
+      "PackagePath": "staticwebassets\\images\\michaelj.jpg"
+    },
+    {
+      "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\theweeknd.jpg",
+      "PackagePath": "staticwebassets\\images\\theweeknd.jpg"
     },
     {
       "Id": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\js\\Register.js",

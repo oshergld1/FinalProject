@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "8Bbo/tbWf/q02NrTkQUJov9Eb1MO+h5rlFrlJNZhf4w=",
+  "Hash": "eXJzup+Zzp1da/+yYw2kvs/qZhOTkMajCl/DPAu89lE=",
   "Source": "FinalProject",
   "BasePath": "_content/FinalProject",
   "Mode": "Default",
@@ -57,6 +57,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FinalProject.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Admin.css",
+      "SourceId": "FinalProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
+      "BasePath": "_content/FinalProject",
+      "RelativePath": "css/Admin#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "o7pd97xro7",
+      "Integrity": "HErvYE3LHHrNPMarpSY4IwiNKnW2IRxw1gCDQFsto7w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Admin.css"
     },
     {
       "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\HomeP.css",
@@ -136,8 +157,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "7avbir99qc",
-      "Integrity": "H+EWFS0kT4lifJNE8r5uXGKA6AHvgWfWIFV31BijVIk=",
+      "Fingerprint": "efic4edimr",
+      "Integrity": "SrQK+v46+iULO8ukhvLUPtHnYXa7gSWzN/rdOn/IrfU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\Singers.css"
@@ -185,12 +206,12 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Beyonce.jpeg",
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\anna.jpg",
       "SourceId": "FinalProject",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
       "BasePath": "_content/FinalProject",
-      "RelativePath": "Images Cards/Beyonce#[.{fingerprint}]?.jpeg",
+      "RelativePath": "images/anna#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -199,19 +220,19 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "1lyvunhqh9",
-      "Integrity": "KxX83KYZuIDmzWWgP2eRgg0GpiDLPhB+bQemAPlPVyk=",
+      "Fingerprint": "pdsul3k0yw",
+      "Integrity": "LUyvxDWD7wtZDzhnlNTX5oraSWPC1SpacQopyRqwwug=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\Images Cards\\Beyonce.jpeg"
+      "OriginalItemSpec": "wwwroot\\images\\anna.jpg"
     },
     {
-      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\BrunoMars.jpeg",
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Beyonce.jpg",
       "SourceId": "FinalProject",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
       "BasePath": "_content/FinalProject",
-      "RelativePath": "Images Cards/BrunoMars#[.{fingerprint}]?.jpeg",
+      "RelativePath": "images/Beyonce#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -220,19 +241,19 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "6lf8we3dha",
-      "Integrity": "FnfhBiGo4+ax3ukl4kX424pP835oXs/IugslIA1bQs0=",
+      "Fingerprint": "nk31zav9qn",
+      "Integrity": "qZy6/Apd1p/I+T2uI/qspYMjpHmoGTDC1nXBu6TG48c=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\Images Cards\\BrunoMars.jpeg"
+      "OriginalItemSpec": "wwwroot\\images\\Beyonce.jpg"
     },
     {
-      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Eyal.jpg",
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\billie.jpg",
       "SourceId": "FinalProject",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
       "BasePath": "_content/FinalProject",
-      "RelativePath": "Images Cards/Eyal#[.{fingerprint}]?.jpg",
+      "RelativePath": "images/billie#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -241,19 +262,19 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "0qec94z6o7",
-      "Integrity": "iL5SvKbdyMYOKeP5Sev9gvUTUoly6T4b/oUZiMCxUqE=",
+      "Fingerprint": "9xxdicz3dz",
+      "Integrity": "AyF2wmUI24mX9ge+N7GOoCgyosz1AS7g8qlBrIwXuGM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\Images Cards\\Eyal.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\billie.jpg"
     },
     {
-      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\LadyGaga.jpeg",
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\bruno.jpg",
       "SourceId": "FinalProject",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
       "BasePath": "_content/FinalProject",
-      "RelativePath": "Images Cards/LadyGaga#[.{fingerprint}]?.jpeg",
+      "RelativePath": "images/bruno#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -262,19 +283,19 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "1j2zgfde60",
-      "Integrity": "cwxchQLF/gedCtNQpyeuq9MFanXWqPXCDobu66InkWg=",
+      "Fingerprint": "5r2yftqdva",
+      "Integrity": "cSVFkWUuABc7g+5LFaKgmXkspYuumx0K5sQEVy1BZbQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\Images Cards\\LadyGaga.jpeg"
+      "OriginalItemSpec": "wwwroot\\images\\bruno.jpg"
     },
     {
-      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\MichaelJackson.jpeg",
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\eden.jpg",
       "SourceId": "FinalProject",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
       "BasePath": "_content/FinalProject",
-      "RelativePath": "Images Cards/MichaelJackson#[.{fingerprint}]?.jpeg",
+      "RelativePath": "images/eden#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -283,19 +304,19 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "6fkg17anyy",
-      "Integrity": "YkhYXignLEVZG6Uhh1RUhdGvqunP9CDrbWsz6LM+X3k=",
+      "Fingerprint": "dsv8r5thze",
+      "Integrity": "7ZGhFJMPCbZ42Pn1esnmNINSLq61lx9dGEDZM9pVRJI=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\Images Cards\\MichaelJackson.jpeg"
+      "OriginalItemSpec": "wwwroot\\images\\eden.jpg"
     },
     {
-      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Noa.jpeg",
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Eyal.jpg",
       "SourceId": "FinalProject",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
       "BasePath": "_content/FinalProject",
-      "RelativePath": "Images Cards/Noa#[.{fingerprint}]?.jpeg",
+      "RelativePath": "images/Eyal#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -304,19 +325,19 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "8drgy0bcuu",
-      "Integrity": "dP8lzgdpH+uxAcUc4UksiYZY6GVpxBIDm9jaMJdDDb0=",
+      "Fingerprint": "8fp2mcxtaj",
+      "Integrity": "zDzmFXvD99nWSUauJdXxGgsyvFJKozW7rRvzIel46gc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\Images Cards\\Noa.jpeg"
+      "OriginalItemSpec": "wwwroot\\images\\Eyal.jpg"
     },
     {
-      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Odeya.jpg",
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\ladyg.jpg",
       "SourceId": "FinalProject",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
       "BasePath": "_content/FinalProject",
-      "RelativePath": "Images Cards/Odeya#[.{fingerprint}]?.jpg",
+      "RelativePath": "images/ladyg#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -325,19 +346,19 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "y28mfyr5de",
-      "Integrity": "lgZjucKeITbeOonsxtLSw5itDvCVJXbowA2XKUIRxNs=",
+      "Fingerprint": "oa4mqsou5a",
+      "Integrity": "QAn2SlvMMToYs36pJh9M2dvb/rWYss6uUYHowambXLk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\Images Cards\\Odeya.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\ladyg.jpg"
     },
     {
-      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Omer.jpg",
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\michaelj.jpg",
       "SourceId": "FinalProject",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
       "BasePath": "_content/FinalProject",
-      "RelativePath": "Images Cards/Omer#[.{fingerprint}]?.jpg",
+      "RelativePath": "images/michaelj#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -346,11 +367,95 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "i05yu49bsr",
-      "Integrity": "4gsAU2ylxBEoae+5BQ5XYLT/snxqTtK02kdAaFVRDlo=",
+      "Fingerprint": "66wjvreo19",
+      "Integrity": "YiuadS33/mzt5IR9cLSg0UvaQoXh8thtbwrGyXMLeY0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\Images Cards\\Omer.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\michaelj.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Noa.jpeg",
+      "SourceId": "FinalProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
+      "BasePath": "_content/FinalProject",
+      "RelativePath": "images/Noa#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "uog6llrqif",
+      "Integrity": "/nJ1qvGwAbMg5gkMHUXKekvBOQsOIZMC8FiQ6ykw7Ig=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Noa.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Odeya.jpg",
+      "SourceId": "FinalProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
+      "BasePath": "_content/FinalProject",
+      "RelativePath": "images/Odeya#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4vhq0chzt6",
+      "Integrity": "8Fx6M4CyEoVWlrMT1OedAnnN2t5voXhi5v19DLIq1G4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Odeya.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Omer.jpg",
+      "SourceId": "FinalProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
+      "BasePath": "_content/FinalProject",
+      "RelativePath": "images/Omer#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "c3zyyyv5j9",
+      "Integrity": "KEAb17dfMeBm672OXJIytu46K9FN5xwkxG5qNAOJCaA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Omer.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\theweeknd.jpg",
+      "SourceId": "FinalProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\",
+      "BasePath": "_content/FinalProject",
+      "RelativePath": "images/theweeknd#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "udnjero48a",
+      "Integrity": "3mgZUqcCIJ3FyTA4q1VpLR7yH50sza+NjDx4ZScxJLM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\theweeknd.jpg"
     },
     {
       "Identity": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\js\\Register.js",
@@ -1678,6 +1783,88 @@
   ],
   "Endpoints": [
     {
+      "Route": "css/Admin.css",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Admin.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1224"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HErvYE3LHHrNPMarpSY4IwiNKnW2IRxw1gCDQFsto7w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 17:35:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HErvYE3LHHrNPMarpSY4IwiNKnW2IRxw1gCDQFsto7w="
+        }
+      ]
+    },
+    {
+      "Route": "css/Admin.o7pd97xro7.css",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Admin.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1224"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HErvYE3LHHrNPMarpSY4IwiNKnW2IRxw1gCDQFsto7w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 17:35:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o7pd97xro7"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Admin.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HErvYE3LHHrNPMarpSY4IwiNKnW2IRxw1gCDQFsto7w="
+        }
+      ]
+    },
+    {
       "Route": "css/HomeP.css",
       "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\HomeP.css",
       "Selectors": [],
@@ -1700,7 +1887,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 15:37:35 GMT"
+          "Value": "Tue, 25 Nov 2025 17:07:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1737,7 +1924,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 15:37:35 GMT"
+          "Value": "Tue, 25 Nov 2025 17:07:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1924,51 +2111,6 @@
       ]
     },
     {
-      "Route": "css/Singers.7avbir99qc.css",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Singers.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2124"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"H+EWFS0kT4lifJNE8r5uXGKA6AHvgWfWIFV31BijVIk=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 04 Jun 2025 10:38:23 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "7avbir99qc"
-        },
-        {
-          "Name": "label",
-          "Value": "css/Singers.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-H+EWFS0kT4lifJNE8r5uXGKA6AHvgWfWIFV31BijVIk="
-        }
-      ]
-    },
-    {
       "Route": "css/Singers.css",
       "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Singers.css",
       "Selectors": [],
@@ -1979,7 +2121,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2124"
+          "Value": "2181"
         },
         {
           "Name": "Content-Type",
@@ -1987,11 +2129,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"H+EWFS0kT4lifJNE8r5uXGKA6AHvgWfWIFV31BijVIk=\""
+          "Value": "\"SrQK+v46+iULO8ukhvLUPtHnYXa7gSWzN/rdOn/IrfU=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 04 Jun 2025 10:38:23 GMT"
+          "Value": "Tue, 25 Nov 2025 20:02:53 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2001,7 +2143,52 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-H+EWFS0kT4lifJNE8r5uXGKA6AHvgWfWIFV31BijVIk="
+          "Value": "sha256-SrQK+v46+iULO8ukhvLUPtHnYXa7gSWzN/rdOn/IrfU="
+        }
+      ]
+    },
+    {
+      "Route": "css/Singers.efic4edimr.css",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Singers.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2181"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SrQK+v46+iULO8ukhvLUPtHnYXa7gSWzN/rdOn/IrfU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 20:02:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "efic4edimr"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Singers.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SrQK+v46+iULO8ukhvLUPtHnYXa7gSWzN/rdOn/IrfU="
         }
       ]
     },
@@ -2192,7 +2379,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 26 Feb 2025 16:05:53 GMT"
+          "Value": "Tue, 25 Nov 2025 16:13:36 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2237,7 +2424,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 26 Feb 2025 16:05:53 GMT"
+          "Value": "Tue, 25 Nov 2025 16:13:36 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2282,7 +2469,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 26 Feb 2025 16:05:53 GMT"
+          "Value": "Tue, 25 Nov 2025 16:13:36 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2319,7 +2506,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 26 Feb 2025 16:05:53 GMT"
+          "Value": "Tue, 25 Nov 2025 16:13:36 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2334,8 +2521,8 @@
       ]
     },
     {
-      "Route": "Images Cards/Beyonce.1lyvunhqh9.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Beyonce.jpeg",
+      "Route": "images/anna.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\anna.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2344,7 +2531,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "97988"
+          "Value": "32768"
         },
         {
           "Name": "Content-Type",
@@ -2352,56 +2539,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"KxX83KYZuIDmzWWgP2eRgg0GpiDLPhB+bQemAPlPVyk=\""
+          "Value": "\"LUyvxDWD7wtZDzhnlNTX5oraSWPC1SpacQopyRqwwug=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:04:52 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "1lyvunhqh9"
-        },
-        {
-          "Name": "label",
-          "Value": "Images Cards/Beyonce.jpeg"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-KxX83KYZuIDmzWWgP2eRgg0GpiDLPhB+bQemAPlPVyk="
-        }
-      ]
-    },
-    {
-      "Route": "Images Cards/Beyonce.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Beyonce.jpeg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "97988"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"KxX83KYZuIDmzWWgP2eRgg0GpiDLPhB+bQemAPlPVyk=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:04:52 GMT"
+          "Value": "Tue, 25 Nov 2025 20:28:14 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2411,13 +2553,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-KxX83KYZuIDmzWWgP2eRgg0GpiDLPhB+bQemAPlPVyk="
+          "Value": "sha256-LUyvxDWD7wtZDzhnlNTX5oraSWPC1SpacQopyRqwwug="
         }
       ]
     },
     {
-      "Route": "Images Cards/BrunoMars.6lf8we3dha.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\BrunoMars.jpeg",
+      "Route": "images/anna.pdsul3k0yw.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\anna.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2426,7 +2568,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "166951"
+          "Value": "32768"
         },
         {
           "Name": "Content-Type",
@@ -2434,11 +2576,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"FnfhBiGo4+ax3ukl4kX424pP835oXs/IugslIA1bQs0=\""
+          "Value": "\"LUyvxDWD7wtZDzhnlNTX5oraSWPC1SpacQopyRqwwug=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 11:13:45 GMT"
+          "Value": "Tue, 25 Nov 2025 20:28:14 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2448,21 +2590,21 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "6lf8we3dha"
+          "Value": "pdsul3k0yw"
         },
         {
           "Name": "label",
-          "Value": "Images Cards/BrunoMars.jpeg"
+          "Value": "images/anna.jpg"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-FnfhBiGo4+ax3ukl4kX424pP835oXs/IugslIA1bQs0="
+          "Value": "sha256-LUyvxDWD7wtZDzhnlNTX5oraSWPC1SpacQopyRqwwug="
         }
       ]
     },
     {
-      "Route": "Images Cards/BrunoMars.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\BrunoMars.jpeg",
+      "Route": "images/Beyonce.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Beyonce.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2471,7 +2613,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "166951"
+          "Value": "210828"
         },
         {
           "Name": "Content-Type",
@@ -2479,11 +2621,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"FnfhBiGo4+ax3ukl4kX424pP835oXs/IugslIA1bQs0=\""
+          "Value": "\"qZy6/Apd1p/I+T2uI/qspYMjpHmoGTDC1nXBu6TG48c=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 11:13:45 GMT"
+          "Value": "Tue, 25 Nov 2025 19:51:51 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2493,13 +2635,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-FnfhBiGo4+ax3ukl4kX424pP835oXs/IugslIA1bQs0="
+          "Value": "sha256-qZy6/Apd1p/I+T2uI/qspYMjpHmoGTDC1nXBu6TG48c="
         }
       ]
     },
     {
-      "Route": "Images Cards/Eyal.0qec94z6o7.jpg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Eyal.jpg",
+      "Route": "images/Beyonce.nk31zav9qn.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Beyonce.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2508,7 +2650,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "43880"
+          "Value": "210828"
         },
         {
           "Name": "Content-Type",
@@ -2516,11 +2658,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"iL5SvKbdyMYOKeP5Sev9gvUTUoly6T4b/oUZiMCxUqE=\""
+          "Value": "\"qZy6/Apd1p/I+T2uI/qspYMjpHmoGTDC1nXBu6TG48c=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:29:30 GMT"
+          "Value": "Tue, 25 Nov 2025 19:51:51 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2530,21 +2672,21 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "0qec94z6o7"
+          "Value": "nk31zav9qn"
         },
         {
           "Name": "label",
-          "Value": "Images Cards/Eyal.jpg"
+          "Value": "images/Beyonce.jpg"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-iL5SvKbdyMYOKeP5Sev9gvUTUoly6T4b/oUZiMCxUqE="
+          "Value": "sha256-qZy6/Apd1p/I+T2uI/qspYMjpHmoGTDC1nXBu6TG48c="
         }
       ]
     },
     {
-      "Route": "Images Cards/Eyal.jpg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Eyal.jpg",
+      "Route": "images/billie.9xxdicz3dz.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\billie.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2553,7 +2695,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "43880"
+          "Value": "149854"
         },
         {
           "Name": "Content-Type",
@@ -2561,48 +2703,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"iL5SvKbdyMYOKeP5Sev9gvUTUoly6T4b/oUZiMCxUqE=\""
+          "Value": "\"AyF2wmUI24mX9ge+N7GOoCgyosz1AS7g8qlBrIwXuGM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:29:30 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=3600, must-revalidate"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-iL5SvKbdyMYOKeP5Sev9gvUTUoly6T4b/oUZiMCxUqE="
-        }
-      ]
-    },
-    {
-      "Route": "Images Cards/LadyGaga.1j2zgfde60.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\LadyGaga.jpeg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "22764"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cwxchQLF/gedCtNQpyeuq9MFanXWqPXCDobu66InkWg=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 06 Mar 2025 10:44:45 GMT"
+          "Value": "Tue, 25 Nov 2025 20:00:27 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2612,21 +2717,21 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "1j2zgfde60"
+          "Value": "9xxdicz3dz"
         },
         {
           "Name": "label",
-          "Value": "Images Cards/LadyGaga.jpeg"
+          "Value": "images/billie.jpg"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-cwxchQLF/gedCtNQpyeuq9MFanXWqPXCDobu66InkWg="
+          "Value": "sha256-AyF2wmUI24mX9ge+N7GOoCgyosz1AS7g8qlBrIwXuGM="
         }
       ]
     },
     {
-      "Route": "Images Cards/LadyGaga.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\LadyGaga.jpeg",
+      "Route": "images/billie.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\billie.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2635,7 +2740,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "22764"
+          "Value": "149854"
         },
         {
           "Name": "Content-Type",
@@ -2643,11 +2748,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"cwxchQLF/gedCtNQpyeuq9MFanXWqPXCDobu66InkWg=\""
+          "Value": "\"AyF2wmUI24mX9ge+N7GOoCgyosz1AS7g8qlBrIwXuGM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 06 Mar 2025 10:44:45 GMT"
+          "Value": "Tue, 25 Nov 2025 20:00:27 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2657,13 +2762,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-cwxchQLF/gedCtNQpyeuq9MFanXWqPXCDobu66InkWg="
+          "Value": "sha256-AyF2wmUI24mX9ge+N7GOoCgyosz1AS7g8qlBrIwXuGM="
         }
       ]
     },
     {
-      "Route": "Images Cards/MichaelJackson.6fkg17anyy.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\MichaelJackson.jpeg",
+      "Route": "images/bruno.5r2yftqdva.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\bruno.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2672,7 +2777,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "118367"
+          "Value": "31905"
         },
         {
           "Name": "Content-Type",
@@ -2680,11 +2785,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"YkhYXignLEVZG6Uhh1RUhdGvqunP9CDrbWsz6LM+X3k=\""
+          "Value": "\"cSVFkWUuABc7g+5LFaKgmXkspYuumx0K5sQEVy1BZbQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 13:59:32 GMT"
+          "Value": "Tue, 25 Nov 2025 19:54:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2694,21 +2799,21 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "6fkg17anyy"
+          "Value": "5r2yftqdva"
         },
         {
           "Name": "label",
-          "Value": "Images Cards/MichaelJackson.jpeg"
+          "Value": "images/bruno.jpg"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-YkhYXignLEVZG6Uhh1RUhdGvqunP9CDrbWsz6LM+X3k="
+          "Value": "sha256-cSVFkWUuABc7g+5LFaKgmXkspYuumx0K5sQEVy1BZbQ="
         }
       ]
     },
     {
-      "Route": "Images Cards/MichaelJackson.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\MichaelJackson.jpeg",
+      "Route": "images/bruno.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\bruno.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2717,7 +2822,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "118367"
+          "Value": "31905"
         },
         {
           "Name": "Content-Type",
@@ -2725,11 +2830,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"YkhYXignLEVZG6Uhh1RUhdGvqunP9CDrbWsz6LM+X3k=\""
+          "Value": "\"cSVFkWUuABc7g+5LFaKgmXkspYuumx0K5sQEVy1BZbQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 13:59:32 GMT"
+          "Value": "Tue, 25 Nov 2025 19:54:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2739,13 +2844,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-YkhYXignLEVZG6Uhh1RUhdGvqunP9CDrbWsz6LM+X3k="
+          "Value": "sha256-cSVFkWUuABc7g+5LFaKgmXkspYuumx0K5sQEVy1BZbQ="
         }
       ]
     },
     {
-      "Route": "Images Cards/Noa.8drgy0bcuu.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Noa.jpeg",
+      "Route": "images/eden.dsv8r5thze.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\eden.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2754,7 +2859,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "24169"
+          "Value": "36392"
         },
         {
           "Name": "Content-Type",
@@ -2762,11 +2867,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"dP8lzgdpH+uxAcUc4UksiYZY6GVpxBIDm9jaMJdDDb0=\""
+          "Value": "\"7ZGhFJMPCbZ42Pn1esnmNINSLq61lx9dGEDZM9pVRJI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:28:08 GMT"
+          "Value": "Tue, 25 Nov 2025 20:26:57 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2776,21 +2881,21 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "8drgy0bcuu"
+          "Value": "dsv8r5thze"
         },
         {
           "Name": "label",
-          "Value": "Images Cards/Noa.jpeg"
+          "Value": "images/eden.jpg"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-dP8lzgdpH+uxAcUc4UksiYZY6GVpxBIDm9jaMJdDDb0="
+          "Value": "sha256-7ZGhFJMPCbZ42Pn1esnmNINSLq61lx9dGEDZM9pVRJI="
         }
       ]
     },
     {
-      "Route": "Images Cards/Noa.jpeg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Noa.jpeg",
+      "Route": "images/eden.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\eden.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2799,7 +2904,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "24169"
+          "Value": "36392"
         },
         {
           "Name": "Content-Type",
@@ -2807,11 +2912,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"dP8lzgdpH+uxAcUc4UksiYZY6GVpxBIDm9jaMJdDDb0=\""
+          "Value": "\"7ZGhFJMPCbZ42Pn1esnmNINSLq61lx9dGEDZM9pVRJI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:28:08 GMT"
+          "Value": "Tue, 25 Nov 2025 20:26:57 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2821,13 +2926,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-dP8lzgdpH+uxAcUc4UksiYZY6GVpxBIDm9jaMJdDDb0="
+          "Value": "sha256-7ZGhFJMPCbZ42Pn1esnmNINSLq61lx9dGEDZM9pVRJI="
         }
       ]
     },
     {
-      "Route": "Images Cards/Odeya.jpg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Odeya.jpg",
+      "Route": "images/Eyal.8fp2mcxtaj.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Eyal.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2836,7 +2941,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "240749"
+          "Value": "29686"
         },
         {
           "Name": "Content-Type",
@@ -2844,48 +2949,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"lgZjucKeITbeOonsxtLSw5itDvCVJXbowA2XKUIRxNs=\""
+          "Value": "\"zDzmFXvD99nWSUauJdXxGgsyvFJKozW7rRvzIel46gc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:28:50 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=3600, must-revalidate"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-lgZjucKeITbeOonsxtLSw5itDvCVJXbowA2XKUIRxNs="
-        }
-      ]
-    },
-    {
-      "Route": "Images Cards/Odeya.y28mfyr5de.jpg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Odeya.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "240749"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"lgZjucKeITbeOonsxtLSw5itDvCVJXbowA2XKUIRxNs=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:28:50 GMT"
+          "Value": "Tue, 25 Nov 2025 20:16:05 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2895,21 +2963,21 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "y28mfyr5de"
+          "Value": "8fp2mcxtaj"
         },
         {
           "Name": "label",
-          "Value": "Images Cards/Odeya.jpg"
+          "Value": "images/Eyal.jpg"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-lgZjucKeITbeOonsxtLSw5itDvCVJXbowA2XKUIRxNs="
+          "Value": "sha256-zDzmFXvD99nWSUauJdXxGgsyvFJKozW7rRvzIel46gc="
         }
       ]
     },
     {
-      "Route": "Images Cards/Omer.i05yu49bsr.jpg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Omer.jpg",
+      "Route": "images/Eyal.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Eyal.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2918,7 +2986,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "55937"
+          "Value": "29686"
         },
         {
           "Name": "Content-Type",
@@ -2926,56 +2994,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"4gsAU2ylxBEoae+5BQ5XYLT/snxqTtK02kdAaFVRDlo=\""
+          "Value": "\"zDzmFXvD99nWSUauJdXxGgsyvFJKozW7rRvzIel46gc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:26:24 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "i05yu49bsr"
-        },
-        {
-          "Name": "label",
-          "Value": "Images Cards/Omer.jpg"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-4gsAU2ylxBEoae+5BQ5XYLT/snxqTtK02kdAaFVRDlo="
-        }
-      ]
-    },
-    {
-      "Route": "Images Cards/Omer.jpg",
-      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\Images Cards\\Omer.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "55937"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"4gsAU2ylxBEoae+5BQ5XYLT/snxqTtK02kdAaFVRDlo=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 07 Mar 2025 14:26:24 GMT"
+          "Value": "Tue, 25 Nov 2025 20:16:05 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2985,7 +3008,499 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-4gsAU2ylxBEoae+5BQ5XYLT/snxqTtK02kdAaFVRDlo="
+          "Value": "sha256-zDzmFXvD99nWSUauJdXxGgsyvFJKozW7rRvzIel46gc="
+        }
+      ]
+    },
+    {
+      "Route": "images/ladyg.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\ladyg.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "124548"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QAn2SlvMMToYs36pJh9M2dvb/rWYss6uUYHowambXLk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 19:57:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QAn2SlvMMToYs36pJh9M2dvb/rWYss6uUYHowambXLk="
+        }
+      ]
+    },
+    {
+      "Route": "images/ladyg.oa4mqsou5a.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\ladyg.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "124548"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QAn2SlvMMToYs36pJh9M2dvb/rWYss6uUYHowambXLk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 19:57:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oa4mqsou5a"
+        },
+        {
+          "Name": "label",
+          "Value": "images/ladyg.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QAn2SlvMMToYs36pJh9M2dvb/rWYss6uUYHowambXLk="
+        }
+      ]
+    },
+    {
+      "Route": "images/michaelj.66wjvreo19.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\michaelj.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "122762"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YiuadS33/mzt5IR9cLSg0UvaQoXh8thtbwrGyXMLeY0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 19:55:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "66wjvreo19"
+        },
+        {
+          "Name": "label",
+          "Value": "images/michaelj.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YiuadS33/mzt5IR9cLSg0UvaQoXh8thtbwrGyXMLeY0="
+        }
+      ]
+    },
+    {
+      "Route": "images/michaelj.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\michaelj.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "122762"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YiuadS33/mzt5IR9cLSg0UvaQoXh8thtbwrGyXMLeY0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 19:55:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YiuadS33/mzt5IR9cLSg0UvaQoXh8thtbwrGyXMLeY0="
+        }
+      ]
+    },
+    {
+      "Route": "images/Noa.jpeg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Noa.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14448"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/nJ1qvGwAbMg5gkMHUXKekvBOQsOIZMC8FiQ6ykw7Ig=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 20:16:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/nJ1qvGwAbMg5gkMHUXKekvBOQsOIZMC8FiQ6ykw7Ig="
+        }
+      ]
+    },
+    {
+      "Route": "images/Noa.uog6llrqif.jpeg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Noa.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14448"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/nJ1qvGwAbMg5gkMHUXKekvBOQsOIZMC8FiQ6ykw7Ig=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 20:16:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "uog6llrqif"
+        },
+        {
+          "Name": "label",
+          "Value": "images/Noa.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/nJ1qvGwAbMg5gkMHUXKekvBOQsOIZMC8FiQ6ykw7Ig="
+        }
+      ]
+    },
+    {
+      "Route": "images/Odeya.4vhq0chzt6.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Odeya.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "185870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8Fx6M4CyEoVWlrMT1OedAnnN2t5voXhi5v19DLIq1G4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 20:16:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4vhq0chzt6"
+        },
+        {
+          "Name": "label",
+          "Value": "images/Odeya.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8Fx6M4CyEoVWlrMT1OedAnnN2t5voXhi5v19DLIq1G4="
+        }
+      ]
+    },
+    {
+      "Route": "images/Odeya.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Odeya.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "185870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8Fx6M4CyEoVWlrMT1OedAnnN2t5voXhi5v19DLIq1G4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 20:16:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8Fx6M4CyEoVWlrMT1OedAnnN2t5voXhi5v19DLIq1G4="
+        }
+      ]
+    },
+    {
+      "Route": "images/Omer.c3zyyyv5j9.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Omer.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "63054"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KEAb17dfMeBm672OXJIytu46K9FN5xwkxG5qNAOJCaA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 20:18:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c3zyyyv5j9"
+        },
+        {
+          "Name": "label",
+          "Value": "images/Omer.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KEAb17dfMeBm672OXJIytu46K9FN5xwkxG5qNAOJCaA="
+        }
+      ]
+    },
+    {
+      "Route": "images/Omer.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\Omer.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "63054"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KEAb17dfMeBm672OXJIytu46K9FN5xwkxG5qNAOJCaA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 20:18:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KEAb17dfMeBm672OXJIytu46K9FN5xwkxG5qNAOJCaA="
+        }
+      ]
+    },
+    {
+      "Route": "images/theweeknd.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\theweeknd.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "136289"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3mgZUqcCIJ3FyTA4q1VpLR7yH50sza+NjDx4ZScxJLM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 19:52:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3mgZUqcCIJ3FyTA4q1VpLR7yH50sza+NjDx4ZScxJLM="
+        }
+      ]
+    },
+    {
+      "Route": "images/theweeknd.udnjero48a.jpg",
+      "AssetFile": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\images\\theweeknd.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "136289"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3mgZUqcCIJ3FyTA4q1VpLR7yH50sza+NjDx4ZScxJLM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Nov 2025 19:52:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "udnjero48a"
+        },
+        {
+          "Name": "label",
+          "Value": "images/theweeknd.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3mgZUqcCIJ3FyTA4q1VpLR7yH50sza+NjDx4ZScxJLM="
         }
       ]
     },

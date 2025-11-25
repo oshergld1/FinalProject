@@ -1,0 +1,72 @@
+﻿@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.row {
+    animation-name: fade-in;
+    animation-duration: 5s;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    background: linear-gradient(45deg, #ffffff, #c5ac84, #7d5a3c);
+    background-size: 400% 400%;
+    animation: gradientAnimation 20s ease infinite;
+}
+#table {
+    width: 90%; 
+    margin-top: 20px;
+    background-color: lightgrey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#content {
+    width: 95%; 
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 10px;
+
+}
+#searchBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    font-size: 40px;
+}
+input {
+    margin-right: 5px;
+}
+

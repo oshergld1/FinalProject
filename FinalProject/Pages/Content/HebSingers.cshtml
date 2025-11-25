@@ -1,8 +1,7 @@
-﻿@page
+﻿@page 
 @model FinalProject.Pages.Content.HebSingersModel
 @{
 }
-
 
 <style>
     .Singers {
@@ -11,118 +10,100 @@
     .menu {
         margin-left: 25px;
     }
-
 </style>
 
+<link href="~/css/singers.css" rel="stylesheet" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-<link href="~/css/Singers.css" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 
-<div id="container">
-    @* עומר אדם *@
-    <div class="Singers">
-        <div class="info">
-            <div class="pics">
-                <img class="images" src="~/images cards/Omer.jpg" />
-            </div>
-            <div class="about">
-                <h1 class="name">עומר אדם</h1>
-                <p class="des">עומר אדם הוא זמר ישראלי פופולרי, שפרץ בשנות ה-2000 עם הלהיטים "פני מלאך" ו-"מאמין". סגנונו משלב פופ, מזרחי ואלקטרוני. מאז, הוא שחרר אלבומים מצליחים וזכה להצלחה רבה.</p>
-            </div>
-        </div>
-        <div class="menu">
-            <div class="apps" onclick=window.open("https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL")>
-                <i class="fa-brands fa-spotify" style="color: #1ED760;"></i>
-            </div>
-            <div class="apps" onclick=window.open("https://music.apple.com/us/artist/omer-adam/451953510")>
-                <i class="fa-brands fa-apple" style="color: #ffffff;"></i>
-            </div>
-            <div class="apps" onclick=window.open("https://music.youtube.com/channel/UCZF1s9c5bnnzDXqH7MN_IDg")>
-                <div id="yt">
-                    <i class="fa-solid fa-play" style="color: #ffffff;"></i>
-                </div>
-            </div>
-        </div>
-    </div>
-    @* אייל גולן *@
-    <div class="Singers">
-        <div class="info">
-            <div class="pics">
-                <img class="images" src="~/images cards/Eyal.jpg" />
-            </div>
-            <div class="about">
-                <h1 class="name">אייל גולן</h1>
-                <p class="des">אייל גולן הוא זמר מזרחי ישראלי מהבולטים ביותר, שפרץ בשנות ה-90 עם הלהיטים "אם תבואי אליי" ו-"הגעת אליי". סגנונו המוזיקלי משלב מזרחי וים-תיכוני, והוא נחשב לאחד הזמרים המצליחים בישראל.</p>
-            </div>
-        </div>
-        <div class="menu">
-            <div class="apps" onclick=window.open("https://open.spotify.com/artist/54jZWpivOTllo1afYNSx5U")>
-                <i class="fa-brands fa-spotify" style="color: #1ED760;"></i>
-            </div>
-            <div class="apps" onclick=window.open("https://music.apple.com/us/artist/eyal-golan/379679142")>
-                <i class="fa-brands fa-apple" style="color: #ffffff;"></i>
-            </div>
-            <div class="apps" onclick=window.open("https://music.youtube.com/channel/UC563QXCF2iFpPh9KugnXxUQ")>
-                <div id="yt">
-                    <i class="fa-solid fa-play" style="color: #ffffff;"></i>
-                </div>
-            </div>
-        </div>
-    </div>
-    @* אודיה *@
-    <div class="Singers">
-        <div class="info">
-            <div class="pics">
-                <img class="images" src="~/images cards/Odeya.jpg" />
-            </div>
-            <div class="about">
-                <h1 class="name">אודיה</h1>
-                <p class="des">אודיה היא זמרת-יוצרת ישראלית שהחלה את דרכה המוזיקלית בשנות ה-2010. היא פרצה לתודעה ב-2018 עם הלהיט "רק אותך". סגנונה המוזיקלי משלב פופ, R&B ובלוז, והיא ידועה בקול הייחודי שלה וביכולת להביא עיבודים חדשניים. מאז שחררה מספר שירים שהפכו ללהיטים.</p>
-            </div>
-        </div>
-        <div class="menu">
-            <div class="apps" onclick=window.open("https://open.spotify.com/artist/28jEBK1RysfSUBHFofFflA")>
-                <i class="fa-brands fa-spotify" style="color: #1ED760;"></i>
-            </div>
-            <div class="apps" onclick=window.open("https://music.apple.com/us/artist/odeya/1487358556")>
-                <i class="fa-brands fa-apple" style="color: #ffffff;"></i>
-            </div>
-            <div class="apps" onclick=window.open("https://music.youtube.com/channel/UCXztLy02mUp_NwV_fNFoQQQ")>
-                <div id="yt">
-                    <i class="fa-solid fa-play" style="color: #ffffff;"></i>
-                </div>
-            </div>
-        </div>
-    </div>
+<body>
+<h1>Singers</h1>
+<div class="grid" id="grid"></div>
 
-    @* נועה קירל *@
-    <div class="Singers">
-        <div class="info">
-            <div class="pics">
-                <img class="images" src="~/images cards/Noa.jpeg" />
-            </div>
-            <div class="about">
-                <h1 class="name">נועה קירל</h1>
-                <p class="des">נועה קירל היא זמרת, שחקנית ודוגמנית ישראלית שהפכה לכוכבת צעירה בשנים האחרונות. היא פרצה לתודעה עם הלהיטים "פאף" ו-"מדברים". סגנונה המוזיקלי משלב פופ ודאנס, והיא ידועה גם בזכות הופעותיה המרשימות ובנוכחותה הציבורית.</p>
-            </div>
-        </div>
-        <div class="menu">
-            <div class="apps" onclick=window.open("https://open.spotify.com/artist/1wak0ZG1LUrZPYx8RDTQoD")>
-                <i class="fa-brands fa-spotify" style="color: #1ED760;"></i>
-            </div>
-            <div class="apps" onclick=window.open("https://music.apple.com/us/artist/noa-kirel/979854604")>
-                <i class="fa-brands fa-apple" style="color: #ffffff;"></i>
-            </div>
-            <div class="apps" onclick=window.open("https://music.youtube.com/channel/UCYXz3HosrdB_k_SGi_JJBFA")>
-                <div id="yt">
-                    <i class="fa-solid fa-play" style="color: #ffffff;"></i>
-                </div>
-            </div>
-        </div>
-    </div>
+<script>
+    const singers = [
+        {
+            name: "Odeya",
+            spotify: "https://open.spotify.com/artist/28jEBK1RysfSUBHFofFflA",
+            apple: "https://music.apple.com/us/artist/odeya/1487358556",
+            youtube: "https://www.youtube.com/OdeyaOfficial",
+            img: '@Url.Content("~/images/Odeya.jpg")'
+        },
+        {
+            name: "Noa Kirel",
+            spotify: "https://open.spotify.com/artist/4kPTr5p1xJ1V3a8h4w0bZP",
+            apple: "https://music.apple.com/us/artist/noa-kirel/1062340868",
+            youtube: "https://www.youtube.com/channel/UCvQhY9Qqf8kA5bXbxuWkGZQ",
+            img: '@Url.Content("~/images/Noa.jpeg")'
+        },
+        {
+            name: "Eyal Golan",
+            spotify: "https://open.spotify.com/artist/0uGJjQwF24Dhndy9IMB5Uj",
+            apple: "https://music.apple.com/us/artist/eyal-golan/192855199",
+            youtube: "https://www.youtube.com/EyalGolanofficial",
+            img: '@Url.Content("~/images/Eyal.jpg")'
+        },
+        {
+            name: "Omer Adam",
+            spotify: "https://open.spotify.com/artist/4FZ1LZzXskjZ7D2SPvHqF0",
+            apple: "https://music.apple.com/us/artist/omer-adam/422188699",
+            youtube: "https://www.youtube.com/OmerAdamOfficial",
+            img: '@Url.Content("~/images/Omer.jpg")'
+        },
+        {
+            name: "Eden Hason",
+            spotify: "https://open.spotify.com/artist/6uQl3gu1AIXyvqCAxnc2q4",
+            apple: "https://music.apple.com/il/artist/%D7%A2%D7%93%D7%9F-%D7%97%D7%A1%D7%95%D7%9F/1180539623",
+            youtube: "https://www.youtube.com/edenhason",
+            img: '@Url.Content("~/images/eden.jpg")'
+        },
+        {
+            name: "Anna Zak",
+            spotify: "https://open.spotify.com/artist/3lVXtKsFTJM8ecY8gqdoCo",
+            apple: "https://music.apple.com/il/artist/%D7%90%D7%A0%D7%94-%D7%96%D7%A7/1271743798",
+            youtube: "https://www.youtube.com/AnnaZakOfficial",
+            img: '@Url.Content("~/images/anna.jpg")'
+        }
+    ];
 
+    const grid = document.getElementById("grid");
 
+    singers.forEach((singer) => {
+        const card = document.createElement("div");
+        card.className = "card";
 
-</div>
+        // Heart button
+        const heart = document.createElement("span");
+        heart.className = "heart";
+        heart.innerHTML = "&#10084;";
+        heart.addEventListener("click", () => heart.classList.toggle("liked"));
+        card.appendChild(heart);
+
+        // Image
+        const img = document.createElement("img");
+        img.src = singer.img;
+        img.alt = singer.name;
+        card.appendChild(img);
+
+        // Name
+        const name = document.createElement("h2");
+        name.textContent = singer.name;
+        card.appendChild(name);
+
+        // Links
+        const links = document.createElement("div");
+        links.className = "links";
+        links.innerHTML = `
+            <a href="${singer.spotify}" target="_blank" class="spotify">Spotify</a>
+            <a href="${singer.apple}" target="_blank" class="apple">Apple</a>
+            <a href="${singer.youtube}" target="_blank" class="youtube">YouTube</a>
+        `;
+        card.appendChild(links);
+
+        grid.appendChild(card);
+    });
+</script>
+
+</body>

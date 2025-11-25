@@ -1,6 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using FinalProject.Model;
 using System.Data;
 
 namespace FinalProject.Pages.Users

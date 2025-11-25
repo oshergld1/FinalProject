@@ -1,38 +1,11 @@
-﻿nav {
-    margin: 0px 0px 16px;
-    padding: 0px 8px;
-}
-
-.Singers {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    background-color: white;
-    border-radius: 50px;
-    width: 100%;
-    margin-top: 25px;
-    animation-name: fade-in;
-    animation-duration: 5s;
-}
-.about > h1 {
-    font-weight: 700;
-}
-.about > p {
-    font-weight: 600;
-}
-#container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-family: fredoka;
-    color: black;
-}
-body {
-    overflow-y: hidden;
+﻿body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6; /* bg-gray-100 */
+    margin: 0;
     background: linear-gradient(45deg, #ffffff, #c5ac84, #7d5a3c);
     background-size: 400% 400%;
     animation: gradientAnimation 20s ease infinite;
+
 }
 @keyframes gradientAnimation {
     0% {
@@ -57,61 +30,96 @@ body {
         opacity: 1;
     }
 }
-.pics > img {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    margin: 10px;
+
+.row {
+    animation-name: fade-in;
+    animation-duration: 5s;
 }
 
-i {
-    font-size: 17px;
+a {
+    text-decoration: none;
 }
 
-.menu {
-    display: flex;
-    flex-direction: row;
-    padding: 12px;
-    align-items: flex-start;
-    margin-right: 25px;
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 24px;
+    padding-top: 5px;
 }
-.info {
-    display: flex;
-    flex-direction: row;
-    align-content: center;
-    justify-content: space-between;
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
 }
-.about {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin-left: 10px;
+
+@media (min-width: 640px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
-.apps {
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.card {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 16px;
+    position: relative;
+}
+
+    .card img {
+        width: 100%;
+        height: 200px; /* גובה קבוע */
+        object-fit: cover; /* יתאים את התמונה בלי לעוות */
+        object-position: center; /* מרכז את התמונה */
+        display: block;
+        border-radius: 10px;
+        margin-bottom: 5px;
+    }
+
+    .card h2 {
+        font-size: 1.2rem;
+        margin: 0 0 8px 0;
+    }
+
+.links {
+    display: flex;
+    gap: 12px;
+}
+
+    .links a {
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    .links .spotify {
+        color: #1DB954;
+    }
+
+    .links .apple {
+        color: #000000;
+    }
+
+    .links .youtube {
+        color: #FF0000;
+    }
+
+.heart {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 24px;
     cursor: pointer;
-    height: 25px;
-    width: 25px;
-    border-radius: 50%;
-    background-color: black;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-left: 7px;
-}
-#yt {
-    border-radius: 50%;
-    border: 2px solid white;
-    width: 20px;
-    height: 20px;
-    background-color: red;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.fa-play {
-    margin-top: 1px;
-    margin-left: 1.5px;
-    font-size: 12px;
+    color: gray;
+    transition: color 0.2s;
 }
 
+    .heart.liked {
+        color: red;
+    }

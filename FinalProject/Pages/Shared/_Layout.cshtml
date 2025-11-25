@@ -1,54 +1,99 @@
-﻿<!DOCTYPE html>
+﻿@inherits Microsoft.AspNetCore.Mvc.Razor.RazorPage<dynamic>
+@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Staric</title>
+
     <link rel="icon" href="~/logo/icon2.png" type="image/x-icon" />
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/MyProject1.styles.css" asp-append-version="true" />
 </head>
+
 <body>
     <header>
-        <nav style="border-bottom-left-radius: 10px; border-bottom-right-radius: 10px;" class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+        <nav class="navbar navbar-expand-sm navbar-light bg-white border-bottom box-shadow mb-3"
+             style="border-bottom-left-radius: 10px; border-bottom-right-radius: 10px;">
             <div class="container">
-                
 
-                <a class="navbar-brand" asp-area="" asp-page="/Index">
-                    <img style="height: 50px; width:90px" src="~/logo/logo.png" />
+                <!-- Logo -->
+                <a class="navbar-brand" asp-page="/Index">
+                    <img style="height: 50px; width: 90px" src="~/logo/logo.png" />
                 </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
                         aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
+
+                <!-- Navigation -->
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                    <ul class="navbar-nav flex-grow-1">
+
+                    <ul class="navbar-nav me-auto">
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Index">Home</a>
+                            <a class="nav-link text-dark" asp-page="/Index">Home</a>
                         </li>
+
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Content/EngSingers">English Singers</a>
+                            <a class="nav-link text-dark" asp-page="/Content/EngSingers">English Singers</a>
                         </li>
+
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Content/HebSingers">Hebrew Singers</a>
+                            <a class="nav-link text-dark" asp-page="/Content/HebSingers">Hebrew Singers</a>
                         </li>
-                        <li class="nav-item">
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Account/Login">Login</a>
-                        </li>
+                    </ul>
+
+                    <!-- RIGHT SIDE MENU -->
+                    <ul class="navbar-nav ms-auto">
+
+                        @if (HttpContextAccessor.HttpContext.Session.GetString("Login") != null)
+                        {
+                            <li class="nav-item">
+                                <span class="nav-link text-dark">
+                                    Hello @HttpContextAccessor.HttpContext.Session.GetString("Login")!
+                                </span>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-page="/Account/Logout">Logout</a>
+                            </li>
+
+                            @if (Context.Session.GetString("Admin") == "true")
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-dark" asp-page="/Account/Admin">Admin Panel</a>
+                                </li>
+                            }
+
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-page="/Account/Login">Login</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-page="/Account/Register">Register</a>
+                            </li>
+                        }
 
                     </ul>
                 </div>
-
             </div>
         </nav>
     </header>
+
     <div class="container">
         <main role="main" class="pb-3">
             @RenderBody()
         </main>
     </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

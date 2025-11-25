@@ -1,0 +1,289 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\osher\\source\\repos\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\content\\hebsingers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\content\\hebsingers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\content\\engsingers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\content\\engsingers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\wwwroot\\css\\singers.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\wwwroot\\css\\singers.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|c:\\users\\osher\\source\\repos\\finalproject\\finalproject\\pages\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A830D4CD-1248-4350-962A-121792C76225}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\pages\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HebSingers.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Content\\HebSingers.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Content\\HebSingers.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Content\\HebSingers.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Content\\HebSingers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T20:19:59.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Singers.css",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Singers.css",
+              "RelativeDocumentMoniker": "FinalProject\\wwwroot\\css\\Singers.css",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Singers.css",
+              "RelativeToolTip": "FinalProject\\wwwroot\\css\\Singers.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T18:52:09.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EngSingers.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Content\\EngSingers.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Content\\EngSingers.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Content\\EngSingers.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Content\\EngSingers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T18:47:40.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.css",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Login.css",
+              "RelativeDocumentMoniker": "FinalProject\\wwwroot\\css\\Login.css",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\wwwroot\\css\\Login.css",
+              "RelativeToolTip": "FinalProject\\wwwroot\\css\\Login.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T16:25:04.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T16:18:20.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "FinalProject\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:12:29.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T16:12:27.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\register.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Account\\register.cshtml.cs",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\register.cshtml.cs",
+              "RelativeToolTip": "FinalProject\\Pages\\Account\\register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:05:30.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "FinalProject\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:00:26.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Program.cs",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeToolTip": "FinalProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:00:13.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\appsettings.json",
+              "RelativeDocumentMoniker": "FinalProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\appsettings.json",
+              "RelativeToolTip": "FinalProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T14:00:07.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T14:00:03.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Index.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:59:52.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "register.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\register.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Account\\register.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\register.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Account\\register.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAGsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:59:47.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Users\\Index.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Users\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:59:35.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\osher\\source\\repos\\FinalProject\\FinalProject\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "FinalProject\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T13:58:31.21Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

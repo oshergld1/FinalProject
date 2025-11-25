@@ -10,8 +10,9 @@
 
 <div id="all">
     <div id="table">
-        <form id="form1" onsubmit="return validateForm()">
+        <form id="form1" method="post" onsubmit="return validateForm()">
             <table>
+
                 <tr>
                     <td>User Name</td>
                     <td>
@@ -102,6 +103,9 @@
                     <td></td>
                 </tr>
             </table>
+            <div style="color: red; font-weight: bold; margin-top: 20px; font-size: 18px;">
+                @Model.msg
+            </div>
         </form>
     </div>
 </div>
