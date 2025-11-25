@@ -1,0 +1,128 @@
+﻿@page
+@model FinalProject.Pages.Content.HebSingersModel
+@{
+}
+
+
+<style>
+    .Singers {
+        direction: rtl;
+    }
+    .menu {
+        margin-left: 25px;
+    }
+
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="~/css/Singers.css" rel="stylesheet" />
+
+<div id="container">
+    @* עומר אדם *@
+    <div class="Singers">
+        <div class="info">
+            <div class="pics">
+                <img class="images" src="~/images cards/Omer.jpg" />
+            </div>
+            <div class="about">
+                <h1 class="name">עומר אדם</h1>
+                <p class="des">עומר אדם הוא זמר ישראלי פופולרי, שפרץ בשנות ה-2000 עם הלהיטים "פני מלאך" ו-"מאמין". סגנונו משלב פופ, מזרחי ואלקטרוני. מאז, הוא שחרר אלבומים מצליחים וזכה להצלחה רבה.</p>
+            </div>
+        </div>
+        <div class="menu">
+            <div class="apps" onclick=window.open("https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL")>
+                <i class="fa-brands fa-spotify" style="color: #1ED760;"></i>
+            </div>
+            <div class="apps" onclick=window.open("https://music.apple.com/us/artist/omer-adam/451953510")>
+                <i class="fa-brands fa-apple" style="color: #ffffff;"></i>
+            </div>
+            <div class="apps" onclick=window.open("https://music.youtube.com/channel/UCZF1s9c5bnnzDXqH7MN_IDg")>
+                <div id="yt">
+                    <i class="fa-solid fa-play" style="color: #ffffff;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    @* אייל גולן *@
+    <div class="Singers">
+        <div class="info">
+            <div class="pics">
+                <img class="images" src="~/images cards/Eyal.jpg" />
+            </div>
+            <div class="about">
+                <h1 class="name">אייל גולן</h1>
+                <p class="des">אייל גולן הוא זמר מזרחי ישראלי מהבולטים ביותר, שפרץ בשנות ה-90 עם הלהיטים "אם תבואי אליי" ו-"הגעת אליי". סגנונו המוזיקלי משלב מזרחי וים-תיכוני, והוא נחשב לאחד הזמרים המצליחים בישראל.</p>
+            </div>
+        </div>
+        <div class="menu">
+            <div class="apps" onclick=window.open("https://open.spotify.com/artist/54jZWpivOTllo1afYNSx5U")>
+                <i class="fa-brands fa-spotify" style="color: #1ED760;"></i>
+            </div>
+            <div class="apps" onclick=window.open("https://music.apple.com/us/artist/eyal-golan/379679142")>
+                <i class="fa-brands fa-apple" style="color: #ffffff;"></i>
+            </div>
+            <div class="apps" onclick=window.open("https://music.youtube.com/channel/UC563QXCF2iFpPh9KugnXxUQ")>
+                <div id="yt">
+                    <i class="fa-solid fa-play" style="color: #ffffff;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    @* אודיה *@
+    <div class="Singers">
+        <div class="info">
+            <div class="pics">
+                <img class="images" src="~/images cards/Odeya.jpg" />
+            </div>
+            <div class="about">
+                <h1 class="name">אודיה</h1>
+                <p class="des">אודיה היא זמרת-יוצרת ישראלית שהחלה את דרכה המוזיקלית בשנות ה-2010. היא פרצה לתודעה ב-2018 עם הלהיט "רק אותך". סגנונה המוזיקלי משלב פופ, R&B ובלוז, והיא ידועה בקול הייחודי שלה וביכולת להביא עיבודים חדשניים. מאז שחררה מספר שירים שהפכו ללהיטים.</p>
+            </div>
+        </div>
+        <div class="menu">
+            <div class="apps" onclick=window.open("https://open.spotify.com/artist/28jEBK1RysfSUBHFofFflA")>
+                <i class="fa-brands fa-spotify" style="color: #1ED760;"></i>
+            </div>
+            <div class="apps" onclick=window.open("https://music.apple.com/us/artist/odeya/1487358556")>
+                <i class="fa-brands fa-apple" style="color: #ffffff;"></i>
+            </div>
+            <div class="apps" onclick=window.open("https://music.youtube.com/channel/UCXztLy02mUp_NwV_fNFoQQQ")>
+                <div id="yt">
+                    <i class="fa-solid fa-play" style="color: #ffffff;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @* נועה קירל *@
+    <div class="Singers">
+        <div class="info">
+            <div class="pics">
+                <img class="images" src="~/images cards/Noa.jpeg" />
+            </div>
+            <div class="about">
+                <h1 class="name">נועה קירל</h1>
+                <p class="des">נועה קירל היא זמרת, שחקנית ודוגמנית ישראלית שהפכה לכוכבת צעירה בשנים האחרונות. היא פרצה לתודעה עם הלהיטים "פאף" ו-"מדברים". סגנונה המוזיקלי משלב פופ ודאנס, והיא ידועה גם בזכות הופעותיה המרשימות ובנוכחותה הציבורית.</p>
+            </div>
+        </div>
+        <div class="menu">
+            <div class="apps" onclick=window.open("https://open.spotify.com/artist/1wak0ZG1LUrZPYx8RDTQoD")>
+                <i class="fa-brands fa-spotify" style="color: #1ED760;"></i>
+            </div>
+            <div class="apps" onclick=window.open("https://music.apple.com/us/artist/noa-kirel/979854604")>
+                <i class="fa-brands fa-apple" style="color: #ffffff;"></i>
+            </div>
+            <div class="apps" onclick=window.open("https://music.youtube.com/channel/UCYXz3HosrdB_k_SGi_JJBFA")>
+                <div id="yt">
+                    <i class="fa-solid fa-play" style="color: #ffffff;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+</div>

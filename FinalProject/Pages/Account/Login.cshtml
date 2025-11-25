@@ -1,0 +1,35 @@
+﻿@page
+@model FinalProject.Pages.Users.LoginModel
+@{
+}
+<link href="~/css/login.css" rel="stylesheet" />
+
+<div class="row justify-content-center align-items-center" style="height:75vh">
+    <div class="col-sm-10 col-md-8 col-lg-6 col-xl-4">
+        <div class="card h-100">
+            <div class="card-header"><h1>Login</h1></div>
+            <div class="card-body">
+                <form method="post">
+                    <div class="mb-3">
+                        <label for="Username" class="form-label">Username</label>
+                        <input type="text" class="form-control" id="Username" name="Username" value="@Model.Username">
+                        <div id="UsernameHelp" class="form-text">Enter you username.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" class="form-control ms-auto" id="password" name="password" value="@Model.password">
+                        <div id="PasswordHelp" class="form-text">Enter a valid password.</div>
+                    </div>
+                    <div class="mb-3 form-text text-danger">
+                        @Model.msg
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+                <a href="/Account/register" class="card-link">Register</a>
+                <a href="#" class="card-link">Forgot password</a>
+            </div>
+        </div>
+    </div>
+</div>
+

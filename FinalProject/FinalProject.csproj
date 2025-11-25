@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="wwwroot\Posters Head\**" />
+    <Content Remove="wwwroot\Posters Head\**" />
+    <EmbeddedResource Remove="wwwroot\Posters Head\**" />
+    <None Remove="wwwroot\Posters Head\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="App_Data\Users.ldf" />
+    <Content Include="App_Data\Users.mdf" />
+    <Content Include="Model\Helper.cs" />
+    <Content Include="Model\User.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\Images Cards\" />
+    <Folder Include="App_Data\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.2" />
+  </ItemGroup>
+
+</Project>

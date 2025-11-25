@@ -1,0 +1,107 @@
+﻿@page
+@model FinalProject.Pages.Users.registerModel
+@{
+}
+<link href="~/css/register.css" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+<script src="~/js/register.js"></script>
+
+<div id="all">
+    <div id="table">
+        <form id="form1" onsubmit="return validateForm()">
+            <table>
+                <tr>
+                    <td>User Name</td>
+                    <td>
+                        <input type="text" name="userName" id="userName" oninput="userNameVal()" />
+                    </td>
+                    <td id="userNameMsg" class="valMsg"></td>
+                </tr>
+                <tr>
+                    <td>First Name</td>
+                    <td>
+                        <input type="text" name="firstName" id="firstName" oninput="firstNameVal()" />
+                    </td>
+                    <td id="firstNameMsg" class="valMsg"></td>
+                </tr>
+                <tr>
+                    <td>Last Name</td>
+                    <td>
+                        <input type="text" name="lastName" id="lastName" oninput="lastNameVal()" />
+                    </td>
+                    <td id="lastNameMsg" class="valMsg"></td>
+                </tr>
+                <tr>
+                    <td>Password</td>
+                    <td>
+                        <input type="password" name="password" id="password" />
+                    </td>
+                    <td id="passwordMsg" class="valMsg"></td>
+                </tr>
+                <tr>
+                    <td>Confirm Password</td>
+                    <td>
+                        <input type="password" name="confirm" id="confirm" onchange="confirmFun()" />
+                    </td>
+                    <td id="confirmMsg" class="valMsg"></td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td>
+                        <input type="text" name="email" id="email" onchange="confirmemail()" />
+                    </td>
+                    <td id="emailMsg" class="valMsg"></td>
+                </tr>
+                <tr>
+                    <td>Phone Number</td>
+                    <td>
+                        <input type="text" name="phone" id="phone" oninput="confirmPhone()" />
+                    </td>
+                    <td id="phoneMsg" class="valMsg"></td>
+                </tr>
+                <tr>
+                    <td>City</td>
+                    <td>
+                        <select name="city" id="city" onchange="confirmcity()">
+                            <option value=""></option>
+                            <option value="Jerusalem">ירושלים</option>
+                            <option value="Tel Aviv">תל אביב</option>
+                            <option value="Haifa">חיפה</option>
+                            <option value="Beer Sheva">באר שבע</option>
+                            <option value="Eilat">אילת</option>
+                        </select>
+                    </td>
+                    <td id="msgCity" class="valMsg"></td>
+                </tr>
+                <tr>
+                    <td>Birth Date</td>
+                    <td>
+                        <input type="date" name="date" />
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" name="gender" value="male" checked> Male
+                        <input type="radio" name="gender" value="female"> Female
+                        <input type="radio" name="gender" value="other"> Other
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td id="buttons">
+                        <div id="divB">
+                            <input id="submit" type="submit" name="submit" />
+                            <input id="reset" type="reset" name="reset" />
+                        </div>
+                    </td>
+                    <td></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</div>
